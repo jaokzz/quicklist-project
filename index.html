@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quicklist</title>
+    <link rel="stylesheet" href="styles/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <main class="page">
+        <header>
+            <div class="logo">
+                <img src="assets/logo-quicklist.svg" alt="">
+            </div>
+        </header>
+
+        <section class="card">
+            <div class="add-items">
+                <a href="#"><span>⭠</span>Voltar</a>
+                <h2>
+                    Compras da semana
+                </h2>
+
+                <div class="input-items">
+                    <input type="text" id="add-item" name="add-items" class="input-add item-check add-items"
+                        placeholder="Adicione um novo item">
+                    <button class="btn" type="button">Adicionar item</button>
+                </div>
+            </div>
+
+            <ul id="lista-compras">
+                <li class="item">
+                    <label class="item-left">
+                        <input type="checkbox" class="item-check item-add" />
+                        <span class="item-text">Pão de forma</span>
+                    </label>
+
+                    <button type="button" class="remover" aria-label="Remover" id="remover">
+                        🗑️
+                    </button>
+                </li>
+            </ul>
+
+
+            <div class="removed" id="removed">
+                <div class="removed-align">
+                    <img src="assets/warning.svg" alt="">
+                    O item foi removido da lista
+                </div>
+                <button>
+                    <img src="assets/X-icon.svg" alt="">
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

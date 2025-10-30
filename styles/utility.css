@@ -1,0 +1,27 @@
+.card a {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    text-decoration: none;
+    color: var(--color-brand);
+}
+
+li {
+    list-style: none;
+}
+
+button,
+label,
+input[type="checkbox"] {
+    cursor: pointer;
+}
+
+input[type="checkbox"]:checked {
+    background: url(../assets/check-selected.svg) contain/cover;
+}
+
+ul {
+    margin: 0;
+    padding-left: 0;
+}
